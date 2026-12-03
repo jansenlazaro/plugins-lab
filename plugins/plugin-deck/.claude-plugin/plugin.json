@@ -1,0 +1,7 @@
+{
+  "name": "plugin-deck",
+  "version": "0.4.0",
+  "description": "/plugin-deck opens a side panel listing the skills and commands you can run, sorted into sections by topic, with search and improve-prompt on top.",
+  "author": { "name": "Jansen Lazaro" },
+  "types": "./types/index.d.ts"
+}

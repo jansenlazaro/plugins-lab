@@ -11,6 +11,11 @@
       "name": "improve-prompt",
       "source": "./plugins/improve-prompt",
       "description": "/improve-prompt opens a pane that asks a few rounds of clarifying questions, then writes you a better prompt."
+    },
+    {
+      "name": "plugin-deck",
+      "source": "./plugins/plugin-deck",
+      "description": "/plugin-deck opens a side panel listing the skills and commands you can run, sorted into sections by topic, with search and improve-prompt on top."
     }
   ]
 }
