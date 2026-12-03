@@ -34,6 +34,7 @@ Each plugin lives in [`plugins/`](plugins/) and is listed in [`.claude-plugin/ma
 | Plugin | What it does |
 | --- | --- |
 | [`improve-prompt`](plugins/improve-prompt/) | Mod. `/improve-prompt <rough prompt or goal>` opens a pane that asks a few rounds of clarifying questions, then writes a better prompt you can put in the prompt box or send. |
+| [`plugin-deck`](plugins/plugin-deck/) | Mod. `/plugin-deck` opens a side panel that lists the skills and slash commands you can run, sorted into sections by topic, with search. Picking one puts it in the prompt box, and `improve-prompt` gets a card on top. |
 
 ## Add a plugin
 
